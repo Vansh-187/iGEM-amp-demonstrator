@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(unzip *)",
+      "Bash(mv FKKHFRRWRWRWKK.pdb FKKHFRRWRWRWKK.pepfold.zip)",
+      "Bash(unzip -p FKKHFRRWRWRWKK.pepfold.zip model1.pdb)",
+      "Bash(curl -sS -o /tmp/esm.txt -w \"HTTP %{http_code}\\\\nCT: %{content_type}\\\\nSize: %{size_download}\\\\n\" -X POST -H \"Content-Type: text/plain\" --data \"FKKHFRRWRWRWKK\" https://api.esmatlas.com/foldSequence/v1/pdb/ --max-time 60)",
+      "Read(//tmp/**)"
+    ]
+  }
+}
